@@ -1,0 +1,36 @@
+<!--
+
+Explanation:
+------------
+
+In-built Django Forms:
+----------------------
+
+        We can create 'forms' in manual also, but here we are creating the 'forms' in inside 'Django'
+
+Step:1
+
+                We have to create 'forms.py' inside your project 'djangoForms'
+            --- you have to import -- 'from django import forms'
+            --- create a 'class' inside that file
+            --- Inside class -- you have to mention the fields
+
+Step:2
+
+                Create one function inside views
+            --- import that 'form.py' in 'views' -- 'from .forms import *'
+            --- Inside function, you have to assign these forms to one variable -- form = forms
+            --- In return render give -- 'html file path' -- In context give 'that form'
+
+Step:3
+
+                 Create one 'html' file in the templates
+                 --- Inside template -- you access that context 'form' like {{form}}
+
+Step:4
+
+                In 'djangoForms' -- create one 'urls.py' -- give your function path there
+                In 'blog' -- 'settings.py' mention your 'project'
+                In 'blog' -- 'urls.py' register your 'project urls' using include
+
+-->
